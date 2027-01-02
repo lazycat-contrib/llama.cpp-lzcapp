@@ -9,8 +9,8 @@ application:
       backend: http://llama-cpp:15730/
 services:
   llama-cpp:
-    # upstream: ghcr.io/ggml-org/llama.cpp:server-vulkan-b13880@sha256:db74662795f9515920258bcf48340b0eed61424df1bd3c859f6e20cf46a9e777
-    image: registry.lazycat.cloud/czyt/ggml-org/llama.cpp:4a5d617f2376c50e
+    # upstream: ghcr.io/ggml-org/llama.cpp:server-vulkan-b13897@sha256:395af262209163f3c47df249a6f854de7c065fe5e04a99bb346ef28acadb50e7
+    image: registry.lazycat.cloud/czyt/ggml-org/llama.cpp:bff08fd468f96d50
     environment:
       - LLAMA_ARG_NO_FIT=true
       - LLAMA_ARG_N_GPU_LAYERS=16
